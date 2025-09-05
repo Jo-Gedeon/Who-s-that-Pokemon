@@ -1,0 +1,73 @@
+/* CSS Reset */
+body,nav,footer,header{
+    margin:0;
+    padding:0;
+    border:0;
+}
+
+body{
+    background-color: rgb(199, 50, 50);
+}
+
+/* CSS for mobile phones */
+@media only screen and (max-width: 600px){
+    
+#showcase{
+    margin-top: 3em;
+    border-width: 3px;
+    border-color: rgb(121, 176, 211);
+    border-style:solid;
+    border-radius: 50%;
+    width: 300px;
+    height: 300px;
+    background-color: rgb(140, 202, 241);
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    z-index: 2; /* Higher z-index so it appears above the line */
+}
+
+#container{
+    position: relative;
+}
+
+#title{
+    text-align: center;
+    color:black;
+    border-color: rgb(105, 37, 37);
+    border-style: solid;
+    border-width: 5px;
+    line-height: 80px;
+    background-color: rgb(140, 202, 241);
+    border-radius: 12em;
+    height: 80px;
+}
+
+#middleline{
+    background-color: rgb(140, 202, 241);
+    width: 100%;
+    height: 100px;
+    margin-top: 150px;
+    margin-left: auto;
+    margin-right: auto;
+    position: absolute;
+    z-index: 1; /* Lower z-index */
+}
+
+#outerCircle {
+    height: 350px;
+    width: 350px;
+    background-color: black;
+    border: solid white 3px;
+    border-radius: 50%;
+    position: absolute;
+    top: 65.5%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+}
+
+
+
+
+}
